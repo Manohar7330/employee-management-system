@@ -1,32 +1,28 @@
 # Employee Management System
 
-## Project Overview
-A RESTful Employee Management System developed using Java and Spring Boot. The application allows users to manage employee records with CRUD operations, validation, exception handling, DTOs, pagination, sorting, and search functionality.
+A RESTful Employee Management System developed using Java, Spring Boot, Spring Data JPA, and PostgreSQL.
 
 ## Technologies Used
-- Java 17
+- Java
 - Spring Boot
 - Spring Data JPA
-- PostgreSQL
 - Hibernate
+- PostgreSQL
 - Maven
-- Postman
+- REST APIs
 - Eclipse IDE
+- Postman
 
 ## Features
-- Create employee records
-- Retrieve all employees
-- Retrieve employee by ID
-- Update employee details
-- Delete employee records
-- Input validation
-- Custom exception handling
-- DTO-based data transfer
-- Pagination and sorting
-- Search employees by name
-- Search employees by department
+- Create, retrieve, update, and delete employee records.
+- Search employees by name and department.
+- Pagination and sorting.
+- Input validation.
+- Global exception handling.
+- DTO-based data transfer.
+- PostgreSQL database integration.
 
-## API Endpoints
+## REST API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -35,18 +31,29 @@ A RESTful Employee Management System developed using Java and Spring Boot. The a
 | POST | `/employees` | Create employee |
 | PUT | `/employees/{id}` | Update employee |
 | DELETE | `/employees/{id}` | Delete employee |
-| GET | `/employees/page` | Pagination and sorting |
-| GET | `/employees/search/name` | Search by name |
-| GET | `/employees/search/department` | Search by department |
+| GET | `/employees/search/name?name=Kumar` | Search by name |
+| GET | `/employees/search/department?department=IT` | Search by department |
+| GET | `/employees/page?page=0&size=5&sortBy=id` | Pagination and sorting |
 
-## Database
-PostgreSQL database: `employee_db`
+## Database Configuration
+
+This project uses PostgreSQL.
+
+Configure the following environment variables before running the application:
+
+- `DB_USERNAME`
+- `DB_PASSWORD`
+
+Database URL: `jdbc:postgresql://localhost:5432/employee_db`
 
 ## How to Run
-1. Clone the repository.
-2. Configure PostgreSQL database credentials in `application.properties`.
-3. Run the application using Eclipse or Maven.
-4. Access the API at `http://localhost:8082`.
 
-## Developer
-Java Developer | Spring Boot | PostgreSQL
+1. Clone this repository.
+2. Open the project in Eclipse or another Java IDE.
+3. Configure PostgreSQL and the environment variables.
+4. Run `EmployeeManagementApplication.java`.
+5. Test the REST APIs using Postman.
+
+## GitHub Repository
+
+[Employee Management System](https://github.com/Manohar7330/employee-management-system)
